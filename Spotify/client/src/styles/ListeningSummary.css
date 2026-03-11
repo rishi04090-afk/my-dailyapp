@@ -1,0 +1,12 @@
+.listening-summary {
+  background: #232323;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 32px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+}
+
+.listening-summary h3 {
+  color: #1db954;
+  margin-bottom: 12px;
+}

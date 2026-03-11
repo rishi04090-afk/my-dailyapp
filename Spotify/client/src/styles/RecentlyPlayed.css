@@ -1,0 +1,22 @@
+.recently-played {
+  background: #232323;
+  border-radius: 12px;
+  padding: 24px;
+  margin-top: 32px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+}
+
+.recently-played h3 {
+  color: #1db954;
+  margin-bottom: 12px;
+}
+
+.recently-played ul {
+  padding-left: 20px;
+}
+
+.recently-played li {
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+}

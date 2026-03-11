@@ -1,0 +1,22 @@
+.top-tracks {
+  background: #232323;
+  border-radius: 12px;
+  padding: 24px;
+  flex: 1;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+}
+
+.top-tracks h3 {
+  color: #1db954;
+  margin-bottom: 16px;
+}
+
+.top-tracks ol {
+  padding-left: 20px;
+}
+
+.top-tracks li {
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+}

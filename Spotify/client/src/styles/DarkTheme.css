@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css?family=Montserrat:400,700&display=swap');
+
+body {
+  background: #191414;
+  color: #fff;
+  font-family: 'Montserrat', sans-serif;
+  margin: 0;
+  min-height: 100vh;
+}
+
+.spotify-btn {
+  background: #1db954;
+  color: #fff;
+  border: none;
+  padding: 12px 32px;
+  border-radius: 24px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.spotify-btn:hover {
+  background: #1ed760;
+}
+
+.login-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: #191414;
+}
+
+.login-box {
+  background: #222;
+  padding: 48px 32px;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+  text-align: center;
+}
+
+.dashboard {
+  display: flex;
+  min-height: 100vh;
+  background: #191414;
+}
+
+.dashboard-main {
+  flex: 1;
+  padding: 32px;
+  background: #222;
+  border-radius: 16px;
+  margin: 32px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+}
+
+.dashboard-row {
+  display: flex;
+  gap: 32px;
+  margin-bottom: 32px;
+}
+
+@media (max-width: 900px) {
+  .dashboard-row {
+    flex-direction: column;
+    gap: 16px;
+  }
+  .dashboard-main {
+    margin: 16px;
+    padding: 16px;
+  }
+}
